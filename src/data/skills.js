@@ -11,6 +11,7 @@ export const skills = [
       "CSS3",
       "Tailwind CSS",
       "Chart.js",
+      "TanStack Query", 
     ],
   },
   {
@@ -52,6 +53,8 @@ export const skills = [
       "Netlify",
       "Vite",
       "Vercel",
+      "nvm",
+      "Turborepo",
     ],
   },
   {
@@ -75,9 +78,11 @@ export const skills = [
     id: 6,
     title: "Currently Exploring",
     skills: [
-      "Full Stack Development",
-      "Next.js Route Handlers",
+      "Tauri",
       "MongoDB",
+      "Python",
+      "AI Implementation",
+      "AI Engineering"
     ],
   },
   {
